@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marxa Senderista Per Miami Platja</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    /* HERO */
+    .hero {
+      background-image: url('cala-las-sirenas-miami-playa-tarragona.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+    }
+
+    /* MENU IMATGES */
+    .menu-img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    /* CARRUSEL IMATGES */
+    .carousel-item img {
+      height: 600px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">Marxa Senderista a Miami Platja</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav2">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav2">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#formulari">Formulari</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacte">Contacte</a></li>
+        <li class="nav-item"><a class="nav-link" href="#mapes">Mapes</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menú</a></li>
+        <li class="nav-item"><a class="nav-link" href="#fotos">Fotos</a></li>
+      </ul>
+      <a class="btn btn-primary ms-3" href="#formulari">Inscriu-te</a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="text-center text-white p-5 hero">
+  <div class="d-flex flex-column justify-content-center align-items-center h-100">
+    <h1 class="display-3">Descobreix la Natura!</h1>
+    <p class="lead">Vine a caminar amb nosaltres...</p>
+    <a href="#formulari" class="btn btn-warning btn-lg">Inscriu-te</a>
+  </div>
+</section>
+
+<!-- Formulari -->
+<section id="formulari" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Formulari d'Inscripció</h2>
+    <div class="card shadow p-4 mx-auto" style="max-width: 700px;">
+      <form>
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Nom" required>
+          </div>
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Cognoms" required>
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <input type="email" class="form-control" placeholder="Email" required>
+          </div>
+          <div class="col-md-6">
+            <input type="tel" class="form-control" placeholder="Telèfon">
+          </div>
+        </div>
+        <div class="mb-3">
+          <select class="form-select" required>
+            <option value="">Tria la ruta</option>
+            <option value="curta">Ruta Curta</option>
+            <option value="llarga">Ruta Llarga</option>
+          </select>
+        </div>
+        <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" required>
+          <label class="form-check-label">Accepto les condicions</label>
+        </div>
+        <div class="mb-3">
+          <select class="form-select">
+            <option value="si">Quedar-se a dinar: Sí</option>
+            <option value="no">No</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Enviar</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Contacte -->
+<section id="contacte" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Contacte</h2>
+    <div class="row g-4">
+      <div class="col-md-5">
+        <div class="card p-3 h-100 shadow-sm">
+          <h5>Informació</h5>
+          <p>Email: info@marxapoble.cat</p>
+          <p>Telèfon: 624 89 87 52</p>
+          <p>Adreça: Carrer d'eivissa, 1</p>
+        </div>
+      </div>
+
+      <div class="col-md-7">
+        <form class="card p-3 shadow-sm h-100">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Nom">
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email">
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Missatge"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary w-100">Enviar Missatge</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Mapes -->
+<section id="mapes" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Mapes de les Rutes</h2>
+
+    <div class="accordion" id="mapAccordion">
+
+      <!-- Ruta llarga -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#rutaLlarga">
+            Ruta Llarga
+          </button>
+        </h2>
+        <div id="rutaLlarga" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+            <iframe src="https://www.google.com/maps/d/embed?mid=1yPvB03bPIXn8mpNDU02h36cEEnbD7Hs&hl=es&ehbc=2E312F"
+              width="100%" height="480"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ruta curta -->
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#rutaCurta">
+            Ruta Curta
+          </button>
+        </h2>
+        <div id="rutaCurta" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            <iframe src="https://www.google.com/maps/d/embed?mid=1rYeFFQpQluzQwHlQp5ZxDlxzypEOA4w&hl=es&ehbc=2E312F"
+              width="100%" height="480"></iframe>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Menú -->
+<section id="menu" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Menú</h2>
+
+    <!-- CENTRADO + SIN HUECO -->
+    <div class="row row-cols-1 row-cols-sm-2 g-4 justify-content-center">
+
+      <!-- Plato 1 -->
+      <div class="col" style="max-width: 400px;">
+        <div class="card shadow-sm">
+          <img src="paella.jpg" class="menu-img img-fluid" alt="Paella">
+          <div class="card-body">
+            <p class="card-text">Arròs melós amb un fons de marisc intens.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 2 -->
+      <div class="col" style="max-width: 400px;">
+        <div class="card shadow-sm">
+          <img src="Fideuá-pollo-conejo.jpg" class="menu-img img-fluid" alt="Fideuá">
+          <div class="card-body">
+            <p class="card-text">Fideus daurats amb trossos de pollastre i sofregit casolà.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Carrusel -->
+<section id="fotos" class="py-5 bg-light">
+  <body class="bg-light">
+
+    <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel">
+    
+      <!-- 🔘 Botones indicadores -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imagen 1"></button>
+        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+        <button type="button" data-bs-target="#miCarrusel" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+      </div>
+    
+      <!-- 🖼️ Imágenes -->
+      <div class="carousel-inner">
+        <!-- Imagen 1 -->
+        <div class="carousel-item active">
+          <img src="cala-las-sirenas-miami-playa-tarragona.jpg" class="d-block w-100 img-fluid" alt="Primera imagen">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Cala sirena</h5>
+          </div>
+        </div>
+    
+        <!-- Imagen 2 -->
+        <div class="carousel-item">
+          <img src="camino-de-ronda-005.jpg" class="d-block w-100 img-fluid" alt="Segunda imagen">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Cami de ronda</h5>
+          </div>
+        </div>
+    
+        <!-- Imagen 3 -->
+        <div class="carousel-item">
+          <img src="miami-playa-003.jpg" class="d-block w-100 img-fluid" alt="Tercera imagen">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Miami Platja</h5>
+          </div>
+        </div>
+      </div>
+    
+      <!--Botones de navegación -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+    
+    <!-- Script de Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+
+<!-- Footer -->
+<footer class="bg-primary text-white text-center py-4">
+  <p>&copy; 2025 Marxa Senderista del Poble</p>
+  <p>Carrer Exemple, 1</p>
+  <div>
+    <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+    <a href="#" class="text-white"><i class="fab fa-twitter"></i></a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+  
